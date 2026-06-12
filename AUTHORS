@@ -193,6 +193,10 @@ tango-dark.conf
 tango-light.conf
 ----------------
  *Colomban Wendling <colomban(at)geany(dot)org>
+ 
+termux-style.conf
+-----------------
+ *Mohit Kumar <mohitkumarkk0704th(at)gmail(dot)com>
 
 tinge.conf
 ----------
