@@ -209,6 +209,13 @@
 [The TangoLight Theme Direct Download](https://raw.githubusercontent.com/geany/geany-themes/master/colorschemes/tango-light.conf)
 
 
+###[The TermuxStyle Theme](../colorschemes/termux-style.conf)
+
+[![termux-style.png](termux-style.png)](termux-style.png "The TermuxStyle  Theme")
+
+[The TermuxStyle Theme Direct Download](https://raw.githubusercontent.com/geany/geany-themes/master/colorschemes/termux-style.conf)
+
+
 ### [The Tinge Theme](../colorschemes/tinge.conf)
 
 [![tinge.png](tinge.png)](tinge.png "The Tinge Theme")
