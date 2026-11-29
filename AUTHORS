@@ -12,14 +12,6 @@ maintainer:
 Will ultimately result in getting your questions answered or forwarded
 to the appropriate person.
 
-abc-dark.conf
--------------
- *irvirty <irvirty(at)gmail(dot)com>
-
-abc-light.conf
---------------
- *irvirty <irvirty(at)gmail(dot)com>
-
 alt.conf
 --------------
  *Nick Treleaven <nick(dot)treleaven(at)btinternet(dot)com>
@@ -159,6 +151,14 @@ railscasts2.conf
 retro.conf
 ----------
  *Matthew Brush <matt(at)geany(dot)org>
+
+simple-dark.conf
+-------------
+ *irvirty <irvirty(at)gmail(dot)com>
+
+simple-light.conf
+--------------
+ *irvirty <irvirty(at)gmail(dot)com>
 
 slushpoppies.conf
 -----------------
